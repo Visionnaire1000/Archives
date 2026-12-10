@@ -1,3 +1,5 @@
+
+// Payment Success after paying with (Stripe,Paypal and Mpesa daraja api)
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { useAuth } from "../../../contexts/AuthContext";

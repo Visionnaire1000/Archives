@@ -1,3 +1,5 @@
+
+// Checkout has Credit Card with Stripe,Paypal and MPESA via Daraja API
 import { useState, useEffect, type SyntheticEvent } from "react";
 import { CreditCard, Smartphone } from "lucide-react";
 import { useCart, type CartItem } from "../../../contexts/CartContext";
